@@ -126,8 +126,6 @@ const SECTIONS: WorkSection[] = [
     title: 'UI/UX',
     tagline: 'Product and interface design',
     items: [
-      { name: 'HR Dashboard', meta: 'Growth Jockey', slug: 'intellsys' },
-      { name: 'Build with US', meta: 'Growth Jockey', slug: 'build-with-us' },
       { name: 'Finding the Best Battery & Inverter Combo', meta: 'Livguard', slug: 'livguard' },
     ],
   },
